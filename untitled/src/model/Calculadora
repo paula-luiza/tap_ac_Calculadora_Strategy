@@ -1,4 +1,4 @@
-import .Adicao;
+package model;
 
 public class Calculadora
 {
